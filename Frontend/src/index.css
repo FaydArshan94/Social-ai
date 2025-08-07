@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+.home {
+  @apply bg-black text-white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.story::-webkit-scrollbar{
+  display: none;
+}
