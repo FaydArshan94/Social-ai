@@ -31,7 +31,7 @@ const suggestions = [
 
 const FollowSuggestions = () => {
     const { user } = useAuth();
-    console.log(user);
+
     
   return (
     <div className="w-full max-w-sm text-sm  hidden lg:block pl-20 pt-8">
